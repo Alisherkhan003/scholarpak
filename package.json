@@ -1,0 +1,15 @@
+{
+  "name": "scholarpak",
+  "version": "1.0.0",
+  "description": "Pakistan's #1 Scholarship Finder - Full Stack MERN App",
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm run dev\"",
+    "seed": "cd backend && npm run seed",
+    "build": "cd frontend && npm run build",
+    "start": "cd backend && npm start"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
